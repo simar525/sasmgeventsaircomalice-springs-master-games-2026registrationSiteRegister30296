@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/alice-springs-master-games-2026",
+      "destination": "/https://asmg.eventsair.com/alice-springs-master-games-2026/registration/Site/Register"
+ },
+ {
+      "source": "/alice-springs-master-games-2026/(.*)",
+      "destination": "https://asmg.eventsair.com/alice-springs-master-games-2026/registration/Site/Register/$1"
+ }
+  ]
+}
